@@ -106,6 +106,6 @@ under the MIT license.
 
 This fork was done at [commit](https://github.com/faisalman/ua-parser-js/commit/693a83de2e4cf8384f43f6a5831e58663c572580).
 
-# License
+## License
 
 [MIT License](./license.md)

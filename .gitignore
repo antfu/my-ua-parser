@@ -10,7 +10,9 @@ Session.vim
 .versions
 
 ### editors ###
-.vscode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea
 *.sublime-*
 
@@ -26,3 +28,6 @@ Icon
 # Files that might appear on external disk
 .Spotlight-V100
 .Trashes
+
+# Build Output
+dist
